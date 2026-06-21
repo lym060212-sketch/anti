@@ -1,0 +1,22 @@
+{
+  "name": "hospital-reservation-app",
+  "version": "1.0.0",
+  "description": "Hospital Wait Time & Reservation Application",
+  "main": "main.cjs",
+  "scripts": {
+    "dev": "vite",
+    "electron:dev": "electron .",
+    "build": "vite build",
+    "start": "electron ."
+  },
+  "dependencies": {
+    "lucide-react": "^0.344.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.1",
+    "electron": "^29.1.0",
+    "vite": "^5.1.4"
+  }
+}
